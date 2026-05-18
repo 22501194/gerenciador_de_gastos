@@ -4,9 +4,13 @@ import java.util.Scanner;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
+import br.com.lili.CotacaoService;
 
 public class Principal {
     public static void main(String[] args) {
+    	  String cotacao = CotacaoService.buscarCotacao();
+
+    	    System.out.println(cotacao);
 
         Scanner scanner = new Scanner(System.in).useLocale(Locale.US);
         List<Gasto> listaDeGastos = new ArrayList<>();
@@ -33,5 +37,8 @@ public class Principal {
         
         scanner.close();
         System.out.println("=== Programa encerrado ===");
+        
+
+      
     }
 }
